@@ -21,7 +21,7 @@ body {
 
     position: relative;
     display: grid;
-    grid-template-rows: 100px 530px 1fr 1fr 2fr 80px;
+    grid-template-rows: 100px 530px 1fr 1fr 2fr 50px;
     grid-template-columns: 1fr;
     grid-template-areas:
         "head"
@@ -86,7 +86,7 @@ ul li a {
 
 header {
     grid-area: h;
-    background-image: url(./Untitled.png);
+    background-image: url(./Tasks\ \(29\).png);
     background-size: cover;
 }
 
@@ -208,6 +208,7 @@ section h2::after {
     border-radius: 20px;
     width: 100px;
     height: 100px;
+    box-shadow: 8px 8px 20px palevioletred;
 }
 
 .part img {
@@ -220,6 +221,7 @@ section h2::after {
 }
 
 .pp {
+    grid-area: p;
     display: flex;
     flex-direction: column;
     background-color: var(--main-color);
@@ -246,13 +248,18 @@ section h2::after {
 
 .projects {
     display: flex;
+    flex-wrap: wrap;
     grid-area: p;
     gap: 20px;
-    height: 600px;
     align-items: center;
     justify-content: center;
     background-color: var(--main-color);
     padding: 20px;
+    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+   
+
 
 }
 
@@ -268,10 +275,15 @@ section h2::after {
     box-shadow: 8px 8px 20px palevioletred;
 
 
+
 }
 
 .project:hover {
     box-shadow: none;
+}
+.part:hover{
+    box-shadow: none;
+    border: 2px solid #585151;
 }
 
 
